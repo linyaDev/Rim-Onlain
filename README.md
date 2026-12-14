@@ -1,4 +1,4 @@
-# HSK Online Launcher — релизы
+# Rim-Onlain — релизы
 
 ## Установка: лаунчер
 

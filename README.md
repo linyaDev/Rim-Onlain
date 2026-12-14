@@ -48,7 +48,7 @@
 
 ---
 
-# HSK Online Launcher — releases
+# Rim-Onlain Launcher — releases
 
 ## Install: the launcher
 

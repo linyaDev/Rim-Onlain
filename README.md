@@ -8,7 +8,7 @@
   Нужен / requires <a href="https://dotnet.microsoft.com/download/dotnet/8.0/runtime">.NET 8 Desktop Runtime</a>
 </p>
 
-# Rim-Onlain
+# Rim Online
 
 Онлайн для сборки [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) на RimWorld 1.7: своя
 колония, наёмники к друзьям и рейды на других игроков.
@@ -20,7 +20,7 @@
 Нужен [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) — без него
 лаунчер не запустится.
 
-1. Распакуйте архив и запустите `RimOnlainLauncher.exe`.
+1. Распакуйте архив и запустите `RimOnlineLauncher.exe`.
 2. Укажите свою установку RimWorld (`RimWorld.exe`) — лаунчер проверит версию и DLC.
 3. Выберите папку для отдельной копии игры под онлайн.
 4. Нажмите установку, дождитесь конца и нажмите «Играть».
@@ -67,7 +67,7 @@
 ## Если моды не совпали
 
 Лобби покажет, каких модов не хватает, какие лишние и какие отличаются, и запишет полный отчёт
-`RimOnlain-mods.txt` в папку с логом игры. Кнопка «Открыть папку с логом» открывает её — пришлите
+`RimOnline-mods.txt` в папку с логом игры. Кнопка «Открыть папку с логом» открывает её — пришлите
 этот файл вместе с логом игры. Обычно помогает переустановка через лаунчер.
 
 ## Лицензия
@@ -77,7 +77,7 @@
 
 ---
 
-# Rim-Onlain
+# Rim Online
 
 Online play for the [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) pack on RimWorld 1.7:
 your own colony, mercenaries to your friends, raids on other players.
@@ -88,7 +88,7 @@ your own colony, mercenaries to your friends, raids on other players.
 
 It needs the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime).
 
-1. Unpack the archive and run `RimOnlainLauncher.exe`.
+1. Unpack the archive and run `RimOnlineLauncher.exe`.
 2. Point it at your RimWorld install (`RimWorld.exe`) — it checks the version and the DLCs.
 3. Choose a folder for a separate copy of the game.
 4. Press install, wait, then press Play.
@@ -127,7 +127,7 @@ be exactly those the launcher installs; the ones below are current as of writing
 ## If the mods do not match
 
 The lobby shows which mods are missing, extra or different, and writes a full report,
-`RimOnlain-mods.txt`, into the game's log folder. The "Open log folder" button opens it — send that
+`RimOnline-mods.txt`, into the game's log folder. The "Open log folder" button opens it — send that
 file together with the game log. Reinstalling with the launcher usually fixes it.
 
 ## License

@@ -1,7 +1,7 @@
 <h2 align="center">
-  <a href="https://github.com/linyaDev/Rim-Onlain/releases/latest">⬇ Скачать лаунчер</a>
+  <a href="https://github.com/linyaDev/Rim-Online/releases/latest">⬇ Скачать лаунчер</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/linyaDev/Rim-Onlain/releases/latest">⬇ Download the launcher</a>
+  <a href="https://github.com/linyaDev/Rim-Online/releases/latest">⬇ Download the launcher</a>
 </h2>
 
 <p align="center">
@@ -59,7 +59,7 @@
    [HSKWealthDelta](https://github.com/linyaDev/HSKWealthDelta),
    [RimHUDSubmodRussian](https://github.com/dodther/RimHUDSubmodRussian).
 4. **Наш мод.** Самый новый архив в
-   [RimOnlain-Release](https://github.com/linyaDev/RimOnlain-Release/releases) (сверху). Распакуйте прямо в `Mods`: внутри несколько папок, нужны все.
+   [RimOnline-Release](https://github.com/linyaDev/RimOnline-Release/releases) (сверху). Распакуйте прямо в `Mods`: внутри несколько папок, нужны все.
 5. **Порядок модов.** Скопируйте `Mods/HSKMultiplayer/ModsConfig.xml` в `SaveData/Config`.
 6. **Настройки модов.** Скопируйте содержимое `Mods/HSKMultiplayer/Settings/Config/` в
    `SaveData/Config` поверх настроек сборки.
@@ -118,7 +118,7 @@ be exactly those the launcher installs; the ones below are current as of writing
 3. **Add-ons.** Each one as a repository archive, into `Mods/<name>`: the nine repositories
    listed in the Russian section above.
 4. **Our mod.** The newest archive in
-   [RimOnlain-Release](https://github.com/linyaDev/RimOnlain-Release/releases) (on top).
+   [RimOnline-Release](https://github.com/linyaDev/RimOnline-Release/releases) (on top).
    Unpack it straight into `Mods`: it holds several folders, all of them are needed.
 5. **Mod order.** Copy `Mods/HSKMultiplayer/ModsConfig.xml` into `SaveData/Config`.
 6. **Mod settings.** Copy the contents of `Mods/HSKMultiplayer/Settings/Config/` into

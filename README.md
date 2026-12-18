@@ -1,45 +1,64 @@
-# Rim-Onlain — релизы
+# Rim-Onlain
 
-## Установка: лаунчер
+Онлайн для сборки [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) на RimWorld 1.7: своя
+колония, наёмники к друзьям и рейды на других игроков.
+
+## Установка через лаунчер (рекомендуется)
 
 **[Скачать лаунчер](../../releases/latest)**
 
 Нужен [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) — без него
-не запустится. Дальше:
+лаунчер не запустится.
 
-1. Просто распакуйте архив и запустите `HSKOnlineLauncher.exe`.
-2. Укажите установленный RimWorld — лаунчер проверит версию и наличие DLC.
-3. Выберите папку, куда поставить отдельную копию RimWorld для игры в онлайн-мод.
-4. Нажмите установку и дождитесь конца. После этого можно нажать «Играть» — получайте
-   удовольствие от игры!
+1. Распакуйте архив и запустите `HSKOnlineLauncher.exe`.
+2. Укажите свою установку RimWorld (`RimWorld.exe`) — лаунчер проверит версию и DLC.
+3. Выберите папку для отдельной копии игры под онлайн.
+4. Нажмите установку, дождитесь конца и нажмите «Играть».
 
-Что он делает: автоматизирует ручную установку и обновление.
+Лаунчер ставит сборку, аддоны и наш мод ровно тех версий, что ждёт сервер, и сам предлагает
+обновления — и сборки, и себя.
 
-**Вашу установку Steam он не трогает.** Её можно обновлять и играть в ваниль как раньше — сборка
-живёт отдельной копией.
+**Вашу установку Steam он не трогает.** Сборка живёт в отдельной копии, ваниль можно обновлять и
+играть как раньше.
 
-Лаунчер сам проверяет обновления и предлагает их поставить.
+## Как играть с другом
+
+Один создаёт колонию: карточка «Колония» → «Новая колония». Второй, когда хост уже в игре,
+нажимает «Наёмник» и «Подключиться» у колонии друга в списке справа. Та же подсказка есть в лобби —
+кнопка «Как играть с другом?».
 
 ## Установка вручную
 
-1. **Игра.** RimWorld **1.6** и пять DLC: Royalty, Ideology, Biotech, Anomaly, Odyssey.
-   Рекомендуем сделать копию папки игры, а не ставить сборку поверх своей Steam-установки.
-2. **Сборка Hardcore SK.** Скачайте архив репозитория:
-   [https://github.com/HardcoreSK/Hardcore-SK/archive/98106a39b9eb055952e9163f2836c8f58c68e5e7.zip](https://github.com/HardcoreSK/Hardcore-SK/archive/98106a39b9eb055952e9163f2836c8f58c68e5e7.zip)
-   и положите содержимое его папки `Mods` в `Mods` вашей копии, а содержимое папки
-   `Config` — в `SaveData/Config` (готовые настройки модов пака).
-3. **Этот мод.** [Скачайте последний релиз](https://github.com/linyaDev/HSKOnlain-Release/releases/latest)
-   из отдельного репозитория `HSKOnlain-Release` и распакуйте архив прямо в `Mods`.
-4. **Порядок модов.** `ModsConfig.xml` уже лежит готовым прямо в архиве этого мода
-   (`HSKMultiplayer/ModsConfig.xml`). Просто скопируйте его в папку настроек игры —
-   дописывать ничего не нужно.
-5. **Настройки модов (необязательно).** Скопируйте содержимое
-   `HSKMultiplayer/Settings/Config/` из того же архива в `SaveData/Config/` вашей копии.
+Только если лаунчер не подходит. Сервер сверяет моды побайтно, поэтому версии должны быть ровно те,
+что ставит лаунчер; ниже — актуальные на момент написания.
 
-Запускайте и приятной игры!
+1. **Игра.** RimWorld **1.7** и пять DLC: Royalty, Ideology, Biotech, Anomaly, Odyssey. Ставьте в
+   копию папки игры, не поверх Steam. Запускайте с отдельной папкой данных:
+   `RimWorld.exe -savedatafolder=SaveData` — дальше пути `SaveData/...` даны от неё.
+2. **Сборка Hardcore SK** (коммит `23cd818`):
+   [архив](https://github.com/HardcoreSK/Hardcore-SK/archive/23cd8187f5b1b81e3e0c9001b5eb2275c17d5b1f.zip).
+   Содержимое его папки `Mods` — в `Mods` копии, содержимое `Config` — в `SaveData/Config`.
+3. **Аддоны.** Каждый — архивом репозитория, в `Mods/<название>`:
+   [CEQuickLoadout](https://github.com/linyaDev/CEQuickLoadout),
+   [HSKDietTracker](https://github.com/linyaDev/HSKDietTracker),
+   [HSKFaith](https://github.com/linyaDev/HSKFaith),
+   [HSKFoodTracker](https://github.com/linyaDev/HSKFoodTracker),
+   [HSKMoreBalanceEconomy](https://github.com/linyaDev/HSKMoreBalanceEconomy),
+   [HSKMoreBalanceQuests](https://github.com/linyaDev/HSKMoreBalanceQuests),
+   [HSKTpsBooster](https://github.com/linyaDev/HSKTPSBooster),
+   [HSKWealthDelta](https://github.com/linyaDev/HSKWealthDelta),
+   [RimHUDSubmodRussian](https://github.com/dodther/RimHUDSubmodRussian).
+4. **Наш мод.** Самый новый архив в
+   [RimOnlain-Release](https://github.com/linyaDev/RimOnlain-Release/releases) (сверху). Распакуйте прямо в `Mods`: внутри несколько папок, нужны все.
+5. **Порядок модов.** Скопируйте `Mods/HSKMultiplayer/ModsConfig.xml` в `SaveData/Config`.
+6. **Настройки модов.** Скопируйте содержимое `Mods/HSKMultiplayer/Settings/Config/` в
+   `SaveData/Config` поверх настроек сборки.
 
-Если после этого лобби пишет, что моды не совпали, — оно и показывает, какие именно: `missing`,
-`extra`, `different`, `switched`.
+## Если моды не совпали
+
+Лобби покажет, каких модов не хватает, какие лишние и какие отличаются, и запишет полный отчёт
+`RimOnlain-mods.txt` в папку с логом игры. Кнопка «Открыть папку с логом» открывает её — пришлите
+этот файл вместе с логом игры. Обычно помогает переустановка через лаунчер.
 
 ## Лицензия
 
@@ -48,46 +67,58 @@
 
 ---
 
-# Rim-Onlain Launcher — releases
+# Rim-Onlain
 
-## Install: the launcher
+Online play for the [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) pack on RimWorld 1.7:
+your own colony, mercenaries to your friends, raids on other players.
+
+## Install with the launcher (recommended)
 
 **[Download the launcher](../../releases/latest)**
 
 It needs the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime).
-Then:
 
-1. Just unpack the archive and run `HSKOnlineLauncher.exe`.
-2. Point it at your RimWorld install — it checks the version and the DLCs.
-3. Choose a folder where it should put a separate copy of RimWorld for the online mod.
-4. Press install and wait. Then press Play - enjoy the game!
+1. Unpack the archive and run `HSKOnlineLauncher.exe`.
+2. Point it at your RimWorld install (`RimWorld.exe`) — it checks the version and the DLCs.
+3. Choose a folder for a separate copy of the game.
+4. Press install, wait, then press Play.
 
-What it does: automates the manual install and update steps below.
+The launcher installs the pack, the add-ons and our mod at exactly the versions the server expects,
+and offers updates on its own — for the pack and for itself.
 
 **Your Steam install is left alone** — the pack lives in a separate copy.
 
-The launcher checks for updates on its own and offers to install them.
+## Playing with a friend
+
+One player creates a colony: the "Colony" card → "New colony". Once the host is in the game, the
+other presses "Mercenary" and then "Join" next to the friend's colony in the list on the right. The
+lobby has the same hint behind the "How to play with a friend?" button.
 
 ## Installing by hand
 
-1. **The game.** RimWorld **1.6** with all five DLCs: Royalty, Ideology, Biotech, Anomaly, Odyssey.
-   We recommend copying the game folder rather than installing the pack over your Steam copy.
-2. **The Hardcore SK pack.** Download the repository archive:
-   [https://github.com/HardcoreSK/Hardcore-SK/archive/98106a39b9eb055952e9163f2836c8f58c68e5e7.zip](https://github.com/HardcoreSK/Hardcore-SK/archive/98106a39b9eb055952e9163f2836c8f58c68e5e7.zip)
-   and put the contents of its `Mods` folder into your copy's `Mods`, and the contents of its
-   `Config` folder into `SaveData/Config` (the pack's own ready-made mod settings).
-3. **This mod.** [Download the latest release](https://github.com/linyaDev/HSKOnlain-Release/releases/latest)
-   from the separate `HSKOnlain-Release` repo and unpack the archive straight into `Mods`.
-4. **Mod order.** `ModsConfig.xml` already comes ready-made inside this mod's own archive
-   (`HSKMultiplayer/ModsConfig.xml`). Just copy it into the game's config folder - nothing
-   to append.
-5. **Mod settings (optional).** Copy the contents of `HSKMultiplayer/Settings/Config/` from the
-   same archive into your copy's `SaveData/Config/`.
+Only if the launcher does not suit you. The server compares mods byte for byte, so the versions must
+be exactly those the launcher installs; the ones below are current as of writing.
 
-Launch it and enjoy!
+1. **The game.** RimWorld **1.7** with all five DLCs: Royalty, Ideology, Biotech, Anomaly, Odyssey.
+   Use a copy of the game folder, not your Steam install. Run it with its own data folder:
+   `RimWorld.exe -savedatafolder=SaveData` — the `SaveData/...` paths below are relative to it.
+2. **The Hardcore SK pack** (commit `23cd818`):
+   [archive](https://github.com/HardcoreSK/Hardcore-SK/archive/23cd8187f5b1b81e3e0c9001b5eb2275c17d5b1f.zip).
+   Its `Mods` folder goes into your copy's `Mods`, its `Config` folder into `SaveData/Config`.
+3. **Add-ons.** Each one as a repository archive, into `Mods/<name>`: the nine repositories
+   listed in the Russian section above.
+4. **Our mod.** The newest archive in
+   [RimOnlain-Release](https://github.com/linyaDev/RimOnlain-Release/releases) (on top).
+   Unpack it straight into `Mods`: it holds several folders, all of them are needed.
+5. **Mod order.** Copy `Mods/HSKMultiplayer/ModsConfig.xml` into `SaveData/Config`.
+6. **Mod settings.** Copy the contents of `Mods/HSKMultiplayer/Settings/Config/` into
+   `SaveData/Config`, over the pack's settings.
 
-If the lobby then says the mods do not match, it also says which ones: `missing`, `extra`,
-`different`, `switched`.
+## If the mods do not match
+
+The lobby shows which mods are missing, extra or different, and writes a full report,
+`RimOnlain-mods.txt`, into the game's log folder. The "Open log folder" button opens it — send that
+file together with the game log. Reinstalling with the launcher usually fixes it.
 
 ## License
 

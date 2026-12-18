@@ -1,3 +1,13 @@
+<h2 align="center">
+  <a href="https://github.com/linyaDev/Rim-Onlain/releases/latest">⬇ Скачать лаунчер</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/linyaDev/Rim-Onlain/releases/latest">⬇ Download the launcher</a>
+</h2>
+
+<p align="center">
+  Нужен / requires <a href="https://dotnet.microsoft.com/download/dotnet/8.0/runtime">.NET 8 Desktop Runtime</a>
+</p>
+
 # Rim-Onlain
 
 Онлайн для сборки [Hardcore SK](https://github.com/HardcoreSK/Hardcore-SK) на RimWorld 1.7: своя

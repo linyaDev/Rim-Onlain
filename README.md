@@ -20,7 +20,7 @@
 Нужен [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) — без него
 лаунчер не запустится.
 
-1. Распакуйте архив и запустите `HSKOnlineLauncher.exe`.
+1. Распакуйте архив и запустите `RimOnlainLauncher.exe`.
 2. Укажите свою установку RimWorld (`RimWorld.exe`) — лаунчер проверит версию и DLC.
 3. Выберите папку для отдельной копии игры под онлайн.
 4. Нажмите установку, дождитесь конца и нажмите «Играть».
@@ -88,7 +88,7 @@ your own colony, mercenaries to your friends, raids on other players.
 
 It needs the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0/runtime).
 
-1. Unpack the archive and run `HSKOnlineLauncher.exe`.
+1. Unpack the archive and run `RimOnlainLauncher.exe`.
 2. Point it at your RimWorld install (`RimWorld.exe`) — it checks the version and the DLCs.
 3. Choose a folder for a separate copy of the game.
 4. Press install, wait, then press Play.
